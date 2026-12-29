@@ -167,8 +167,6 @@ redirect_from:
         }
 
         /* LEFT - Info */
-        .contact-info-col {}
-
         .section-label { font-size: 11px; letter-spacing: 0.25em; text-transform: uppercase; color: var(--gold); display: flex; align-items: center; gap: 12px; margin-bottom: 20px; }
         .section-label::before { content: ''; display: block; width: 32px; height: 1px; background: var(--gold); }
 
@@ -209,8 +207,6 @@ redirect_from:
             flex-shrink: 0;
             color: var(--gold);
         }
-
-        .contact-detail-info {}
 
         .contact-detail-label {
             font-size: 10px;
@@ -319,6 +315,7 @@ redirect_from:
             border-radius: 0;
             transition: border-color 0.3s;
             -webkit-appearance: none;
+            appearance: none;
         }
 
         .form-control:focus { border-color: var(--gold); background: white; }
@@ -477,6 +474,7 @@ redirect_from:
             <p class="form-subtitle">Fields marked with * are required.</p>
 
             <form action="https://formcarry.com/s/pGZ1bK3Ig2z" method="POST" enctype="multipart/form-data">
+                <input type="hidden" name="_gotcha" value="">
                 <div class="form-group">
                     <label for="name">Name *</label>
                     <input type="text" class="form-control" id="name" name="name" required placeholder="Your full name">
