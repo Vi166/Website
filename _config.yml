@@ -1,0 +1,4 @@
+url: https://christinescurtains.co.uk
+baseurl: ""
+plugins:
+  - jekyll-redirect-from

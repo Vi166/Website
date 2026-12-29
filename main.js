@@ -1,3 +1,7 @@
+if (window.location.pathname === '/index.html') {
+    window.history.replaceState(window.history.state, '', `/${window.location.search}${window.location.hash}`);
+}
+
 // =============================================
 // NAV SCROLL EFFECT
 // =============================================

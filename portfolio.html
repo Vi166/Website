@@ -1,20 +1,26 @@
+---
+permalink: /portfolio/
+redirect_from:
+    - /portfolio.html
+---
 <!DOCTYPE html>
 <html lang="en-GB">
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=Edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="/">
 
     <!-- Primary SEO -->
     <title>Portfolio - Bespoke Curtains & Blinds Gallery Kidderminster | Christine's Curtains</title>
     <meta name="description" content="See our portfolio of handmade bespoke curtains, Roman blinds, soft furnishings and narrowboat curtains. Based in Kidderminster, Worcestershire. Call 07890 895245 for a free quote.">
     <meta name="keywords" content="curtains portfolio Kidderminster, bespoke curtains gallery, Roman blinds examples, narrowboat curtains gallery, handmade curtains photos Worcestershire">
-    <link rel="canonical" href="https://christinescurtains.co.uk/portfolio.html">
+    <link rel="canonical" href="https://christinescurtains.co.uk/portfolio/">
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 
     <!-- Open Graph -->
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://christinescurtains.co.uk/portfolio.html">
+    <meta property="og:url" content="https://christinescurtains.co.uk/portfolio/">
     <meta property="og:title" content="Portfolio - Handmade Curtains & Blinds Gallery | Christine's Curtains, Kidderminster">
     <meta property="og:description" content="Browse our gallery of bespoke handmade curtains, Roman blinds and soft furnishings. Based in Kidderminster. Free home visit & quote - 07890 895245.">
     <meta property="og:image" content="https://christinescurtains.co.uk/Images/1.png">
@@ -29,8 +35,8 @@
     {
       "@context": "https://schema.org",
       "@type": "WebPage",
-      "@id": "https://christinescurtains.co.uk/portfolio.html",
-      "url": "https://christinescurtains.co.uk/portfolio.html",
+    "@id": "https://christinescurtains.co.uk/portfolio/",
+    "url": "https://christinescurtains.co.uk/portfolio/",
       "name": "Portfolio - Bespoke Curtains & Blinds Gallery Kidderminster",
       "description": "Gallery of handmade bespoke curtains, Roman blinds, soft furnishings and narrowboat curtains by Christine's Curtains, Kidderminster.",
       "isPartOf": {"@type": "WebSite", "url": "https://christinescurtains.co.uk/"},
@@ -38,7 +44,7 @@
         "@type": "BreadcrumbList",
         "itemListElement": [
           {"@type": "ListItem","position": 1,"name": "Home","item": "https://christinescurtains.co.uk/"},
-          {"@type": "ListItem","position": 2,"name": "Portfolio","item": "https://christinescurtains.co.uk/portfolio.html"}
+          {"@type": "ListItem","position": 2,"name": "Portfolio","item": "https://christinescurtains.co.uk/portfolio/"}
         ]
       }
     }
@@ -174,6 +180,12 @@
             transition: transform 0.6s cubic-bezier(0.4,0,0.2,1), filter 0.4s;
         }
 
+        .masonry-item[data-img="Images/5.jpg"] img {
+            aspect-ratio: 4 / 3;
+            height: auto;
+            object-fit: cover;
+        }
+
         .masonry-item:hover img {
             transform: scale(1.04);
             filter: sepia(0%);
@@ -266,11 +278,11 @@
 
     <nav id="mainNav">
         <div class="nav-inner">
-            <a href="index.html" class="nav-logo"><img src="logo.svg" alt="Christine's Curtains"></a>
+            <a href="/" class="nav-logo"><img src="logo.svg" alt="Christine's Curtains"></a>
             <ul class="nav-links">
-                <li><a href="services.html">Services</a></li>
-                <li><a href="portfolio.html">Portfolio</a></li>
-                <li><a href="contact.html" class="nav-cta">Get in Touch</a></li>
+                <li><a href="/services/">Services</a></li>
+                <li><a href="/portfolio/">Portfolio</a></li>
+                <li><a href="/contact/" class="nav-cta">Get in Touch</a></li>
             </ul>
             <button class="nav-hamburger" id="hamburgerBtn" aria-label="Open menu">
                 <span></span><span></span><span></span>
@@ -281,15 +293,15 @@
     <div class="sidebar-overlay" id="sidebarOverlay"></div>
     <div class="sidebar" id="sidebar">
         <button class="sidebar-close" id="sidebarClose">×</button>
-        <a href="index.html">Home</a>
-        <a href="services.html">Services</a>
-        <a href="portfolio.html">Portfolio</a>
-        <a href="contact.html">Contact</a>
+        <a href="/">Home</a>
+        <a href="/services/">Services</a>
+        <a href="/portfolio/">Portfolio</a>
+        <a href="/contact/">Contact</a>
     </div>
 
     <header class="page-header">
         <div class="page-header-inner">
-            <p class="breadcrumb"><a href="index.html">Home</a> &nbsp;/&nbsp; Portfolio</p>
+            <p class="breadcrumb"><a href="/">Home</a> &nbsp;/&nbsp; Portfolio</p>
             <h1 class="page-title"><em>Portfolio</em></h1>
             <p class="page-subtitle">A selection of recent work. Every piece handmade, every installation personal.</p>
         </div>
@@ -347,7 +359,7 @@
         <div class="cta-strip-inner">
             <h2>Like what you <em>see?</em></h2>
             <p>Get in touch to discuss your project. I'd love to help transform your space with something made just for you.</p>
-            <a href="contact.html" class="btn-primary">
+            <a href="/contact/" class="btn-primary">
                 <span>Get in Touch</span>
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
             </a>
@@ -359,10 +371,11 @@
             <div class="footer-top">
                 <div class="footer-brand">Christine's Curtains<span>Kidderminster, England</span></div>
                 <ul class="footer-nav">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="services.html">Services</a></li>
-                    <li><a href="portfolio.html">Portfolio</a></li>
-                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/services/">Services</a></li>
+                    <li><a href="/portfolio/">Portfolio</a></li>
+                    <li><a href="/contact/">Contact</a></li>
+                    <li><a href="/privacy/">Privacy Policy</a></li>
                 </ul>
             </div>
             <div class="footer-bottom">
